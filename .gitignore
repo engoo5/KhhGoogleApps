@@ -53,10 +53,7 @@ Thumbs.db
 **/ios/Pods/
 **/ios/.symlinks/
 
-# Signing keys — NEVER commit these
-**/*.jks
-**/*.keystore
-**/key.properties
+
 
 # Build outputs
 **/app-release.aab
