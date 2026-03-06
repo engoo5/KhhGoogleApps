@@ -1,0 +1,9 @@
+How to Use This Privacy Policy:
+
+1. I have generated a file named `privacy_policy.html` in your project folder.
+2. The easiest way to host this for free is to use Google Sites (sites.google.com).
+3. Create a new Blank Site.
+4. Add a "Text Box" to the page.
+5. Open `privacy_policy.html` in your browser, copy all the text, and paste it into the Google Site.
+6. Publish the site and copy the public URL.
+7. Paste that URL into your Google Play Console under App Content -> Privacy Policy.
